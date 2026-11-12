@@ -93,6 +93,9 @@ export function Plans() {
             );
           })}
         </motion.div>
+        <p className="mt-6 text-center text-sm text-ink-500">
+          Precios expresados en dólares estadounidenses (USD).
+        </p>
       </div>
     </section>
   );

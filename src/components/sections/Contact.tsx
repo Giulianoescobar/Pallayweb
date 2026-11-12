@@ -27,9 +27,9 @@ export function Contact() {
     const message = String(data.get('message') ?? '');
 
     // Compose a WhatsApp message with the form data and open the chat.
-    const text = `Hola Pallayweb, soy ${name} (${email}).%0A Servicio: ${service}.%0A Mensaje: ${message}`;
+    const text = `Hola Pallayweb, soy ${name} (${email}).\nServicio: ${service}.\nMensaje: ${message}`;
     window.open(
-      `https://wa.me/${SITE.whatsappNumber}?text=${text}`,
+      whatsappHref(text),
       '_blank',
       'noopener,noreferrer',
     );
@@ -57,7 +57,7 @@ export function Contact() {
                   Cuéntanos tu proyecto y recibe una cotización hoy.
                 </h2>
                 <p className="mt-4 text-white/60">
-                  Respondemos en menos de 24 horas. Sin compromiso, sin costo
+                  Te respondemos lo antes posible. Sin compromiso, sin costo
                   oculto.
                 </p>
               </Reveal>
@@ -105,29 +105,35 @@ export function Contact() {
               <Reveal>
                 <form onSubmit={onSubmit} className="flex flex-col gap-5">
                   <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
-                    <Field label="Nombre" name="name" placeholder="Tu nombre" required />
+                    <Field label="Nombre" name="name" placeholder="Tu nombre" required autoComplete="name" />
                     <Field
                       label="Email"
                       name="email"
                       type="email"
                       placeholder="tucorreo@empresa.com"
                       required
+                      autoComplete="email"
                     />
                   </div>
 
                   <div className="flex flex-col gap-2">
-                    <label className="text-sm font-medium text-ink-700">
+                    <span id="servicio-label" className="text-sm font-medium text-ink-700">
                       Servicio
-                    </label>
-                    <div className="flex flex-wrap gap-2">
+                    </span>
+                    <div
+                      role="group"
+                      aria-labelledby="servicio-label"
+                      className="flex flex-wrap gap-2"
+                    >
                       {SERVICES_OPTIONS.map((opt) => (
                         <button
                           key={opt}
                           type="button"
+                          aria-pressed={service === opt}
                           onClick={() => setService(opt)}
                           className={`rounded-full px-3.5 py-1.5 text-xs font-medium transition-colors ${
                             service === opt
-                              ? 'bg-accent-500 text-white'
+                              ? 'bg-accent-600 text-white'
                               : 'bg-ink-50 text-ink-600 hover:bg-ink-100'
                           }`}
                         >
@@ -147,7 +153,7 @@ export function Contact() {
                       rows={4}
                       required
                       placeholder="Cuéntanos sobre tu proyecto, objetivos y plazos..."
-                      className="w-full resize-none rounded-xl border border-ink-100 bg-white px-4 py-3 text-sm text-ink-900 placeholder:text-ink-300 transition-colors focus:border-accent-400 focus:outline-none focus:ring-2 focus:ring-accent-100"
+                      className="w-full resize-none rounded-xl border border-ink-100 bg-white px-4 py-3 text-sm text-ink-900 placeholder:text-ink-400 transition-colors focus:border-accent-400 focus:outline-none focus:ring-2 focus:ring-accent-100"
                     />
                   </div>
 
@@ -183,12 +189,14 @@ function Field({
   type = 'text',
   placeholder,
   required,
+  autoComplete,
 }: {
   label: string;
   name: string;
   type?: string;
   placeholder?: string;
   required?: boolean;
+  autoComplete?: string;
 }) {
   return (
     <div className="flex flex-col gap-2">
@@ -201,7 +209,8 @@ function Field({
         type={type}
         required={required}
         placeholder={placeholder}
-        className="w-full rounded-xl border border-ink-100 bg-white px-4 py-3 text-sm text-ink-900 placeholder:text-ink-300 transition-colors focus:border-accent-400 focus:outline-none focus:ring-2 focus:ring-accent-100"
+        autoComplete={autoComplete}
+        className="w-full rounded-xl border border-ink-100 bg-white px-4 py-3 text-sm text-ink-900 placeholder:text-ink-400 transition-colors focus:border-accent-400 focus:outline-none focus:ring-2 focus:ring-accent-100"
       />
     </div>
   );

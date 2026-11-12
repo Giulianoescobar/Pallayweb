@@ -1,14 +1,6 @@
 import { Sparkles, ArrowUpRight } from 'lucide-react';
 import { SITE, NAV_LINKS, whatsappHref } from '@/content/site';
-
-const SERVICES_LINKS = [
-  'Páginas web',
-  'Landing pages',
-  'Tiendas online',
-  'Sistemas web',
-  'SEO',
-  'Mantenimiento',
-];
+import { SERVICE_NAV } from '@/content/pages';
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -18,7 +10,7 @@ export function Footer() {
       <div className="container-px py-16">
         <div className="grid grid-cols-2 gap-10 md:grid-cols-4 lg:grid-cols-5">
           <div className="col-span-2 lg:col-span-2">
-            <a href="#top" className="flex items-center gap-2" aria-label="Pallayweb inicio">
+            <a href="/#top" className="flex items-center gap-2" aria-label="Pallayweb inicio">
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-ink-900 text-white">
                 <Sparkles className="h-4 w-4" />
               </span>
@@ -60,13 +52,13 @@ export function Footer() {
           <div>
             <h3 className="text-sm font-semibold text-ink-900">Servicios</h3>
             <ul className="mt-4 flex flex-col gap-2.5">
-              {SERVICES_LINKS.map((s) => (
-                <li key={s}>
+              {SERVICE_NAV.map((s) => (
+                <li key={s.href}>
                   <a
-                    href="#servicios"
+                    href={s.href}
                     className="text-sm text-ink-500 transition-colors hover:text-accent-600"
                   >
-                    {s}
+                    {s.label}
                   </a>
                 </li>
               ))}
@@ -97,16 +89,16 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-ink-100 pt-6 sm:flex-row">
-          <p className="text-xs text-ink-400">
+          <p className="text-xs text-ink-400" suppressHydrationWarning>
             © {year} {SITE.name}. Todos los derechos reservados.
           </p>
           <div className="flex gap-5 text-xs text-ink-400">
-            <a href="#" className="hover:text-accent-600">
-              Privacidad
+            <a href="/contacto/" className="hover:text-accent-600">
+              Contacto y cotizaciones
             </a>
-            <a href="#" className="hover:text-accent-600">
-              Términos
-            </a>
+            {/* Privacidad y Términos: las rutas /politica-de-privacidad/ y /terminos-y-condiciones/
+                existen pero con el documento "en preparación" (noindex). Agrega aquí sus enlaces
+                (usa LEGAL_PAGES de src/content/pages.ts) cuando los textos definitivos estén revisados. */}
           </div>
         </div>
       </div>

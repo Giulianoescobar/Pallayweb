@@ -10,6 +10,7 @@ export default {
           100: '#ffedd5',
           500: '#fb923c', // <-- Tu naranja principal
           600: '#ea580c', // Hover un poco más oscuro
+          700: '#c2410c', // Solo texto naranja sobre fondo blanco (contraste AA)
         },
         // Brand accent — the single source of truth for the blue used across the UI.
         accent: {

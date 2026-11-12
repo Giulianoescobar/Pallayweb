@@ -1,0 +1,36 @@
+# Para hostings Apache / cPanel (otros hostings lo ignoran).
+# Sube el CONTENIDO de la carpeta dist/ a public_html/.
+
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 1) Forzar HTTPS
+  RewriteCond %{HTTPS} off
+  RewriteRule ^ https://www.pallayweb.com%{REQUEST_URI} [L,R=301]
+
+  # 2) Dominio sin www → con www (debe coincidir con SITE_URL en src/content/site.ts)
+  RewriteCond %{HTTP_HOST} ^pallayweb\.com$ [NC]
+  RewriteRule ^ https://www.pallayweb.com%{REQUEST_URI} [L,R=301]
+
+  # 3) Las carpetas sin barra final se redirigen a la versión con barra (/tiendas-online → /tiendas-online/)
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.*)$ /$1/ [L,R=301]
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 week"
+  ExpiresByType image/jpeg "access plus 1 week"
+  ExpiresByType image/png "access plus 1 week"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>

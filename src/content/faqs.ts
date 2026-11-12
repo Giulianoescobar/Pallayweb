@@ -6,7 +6,7 @@ export type Faq = {
 export const FAQS: Faq[] = [
   {
     q: '¿Cuánto tarda en estar lista mi web?',
-    a: 'Una landing page se entrega en 7 días hábiles, un sitio profesional en 2–3 semanas y proyectos a medida dependen del alcance. En la primera llamada te damos un cronograma exacto.',
+    a: 'Depende del tipo de proyecto y de su alcance: una landing page es más rápida que un sitio con varias secciones, y un sistema a medida requiere más tiempo. Después de conocer tu proyecto te proponemos un cronograma.',
   },
   {
     q: '¿La web será editable por mí?',
@@ -22,10 +22,10 @@ export const FAQS: Faq[] = [
   },
   {
     q: '¿Aceptan proyectos de cualquier país?',
-    a: 'Sí, trabajamos de forma 100% remota con clientes en toda Latinoamérica y España. Coordinamos reuniones en tu zona horaria y usamos herramientas colaborativas.',
+    a: 'Sí, trabajamos de forma 100% remota y atendemos proyectos de América Latina, Estados Unidos y Canadá, España y el resto de Europa. Coordinamos reuniones en tu zona horaria y usamos herramientas colaborativas.',
   },
   {
     q: '¿Cómo solicito una cotización?',
-    a: 'Escríbenos por WhatsApp o completa el formulario de contacto. En menos de 24h te respondemos con una propuesta y presupuesto sin compromiso.',
+    a: 'Escríbenos por WhatsApp o completa el formulario de contacto. Te respondemos lo antes posible con una propuesta y presupuesto sin compromiso.',
   },
 ];

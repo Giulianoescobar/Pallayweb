@@ -30,7 +30,7 @@ export function Process() {
               variants={fadeUp}
               className="group relative flex flex-col gap-4 bg-white p-8 transition-colors hover:bg-accent-50/40"
             >
-              <span className="text-5xl font-bold tracking-tight text-ink-100 transition-colors group-hover:text-accent-200">
+              <span aria-hidden="true" className="text-5xl font-bold tracking-tight text-ink-100 transition-colors group-hover:text-accent-200">
                 {step.number}
               </span>
               <h3 className="text-lg font-semibold text-ink-900">{step.title}</h3>

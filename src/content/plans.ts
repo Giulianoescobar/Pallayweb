@@ -14,8 +14,8 @@ export type Plan = {
 export const PLANS: Plan[] = [
   {
     name: 'Emprende',
-    price: 'S/. 399',
-    period: 'SOLES',
+    price: 'US$ 120',
+    period: 'USD',
     description: 'Ideal para pequeños negocios que desean conseguir más clientes por Internet.',
     features: [
       '1 página optimizada',
@@ -29,8 +29,8 @@ export const PLANS: Plan[] = [
   },
   {
     name: 'Negocio',
-    price: 'S/. 799',
-    period: 'SOLES',
+    price: 'US$ 250',
+    period: 'USD',
     description: 'La opción más elegida por empresas que necesitan un sitio completo y escalable.',
     features: [
       'Hasta 6 páginas',
@@ -46,9 +46,9 @@ export const PLANS: Plan[] = [
   },
   {
     name: 'Empresa',
-    period: 'SOLES. DESDE..',
-    price: 'S/. 1299',
-    period: 'SOLES. DESDE..',
+    
+    price: 'US$ 350',
+    period: 'USD · DESDE',
     description: 'Tiendas online, sistemas web o plataformas con necesidades avanzadas.',
     features: [
       'Páginas ilimitadas',

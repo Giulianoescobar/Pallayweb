@@ -2,15 +2,15 @@ import { TECH_STACK } from '@/content/technologies';
 import { Reveal } from '@/lib/motion';
 
 export function Technologies() {
-  // Duplicate the list to create a seamless marquee loop.
-  const loop = [...TECH_STACK, ...TECH_STACK];
+  // Se repite la lista 4 veces para que el bucle del carrusel llene también pantallas anchas.
+  const loop = [...TECH_STACK, ...TECH_STACK, ...TECH_STACK, ...TECH_STACK];
 
   return (
     <section className="border-y border-ink-100 bg-white py-16 sm:py-20">
       <div className="container-px">
         <Reveal className="text-center">
           <p className="text-sm font-medium uppercase tracking-widest text-ink-400">
-            Tecnologías que dominamos
+            Tecnologías que utilizamos
           </p>
         </Reveal>
       </div>
@@ -20,7 +20,8 @@ export function Technologies() {
           {loop.map((tech, i) => (
             <span
               key={`${tech.name}-${i}`}
-              className="shrink-0 text-2xl font-bold tracking-tight text-ink-300 transition-colors hover:text-ink-700 sm:text-3xl"
+              aria-hidden={i >= TECH_STACK.length ? true : undefined}
+              className="shrink-0 text-2xl font-bold tracking-tight text-ink-400 transition-colors hover:text-ink-700 sm:text-3xl"
             >
               {tech.name}
             </span>

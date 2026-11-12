@@ -32,10 +32,12 @@ export function Navbar() {
         <nav className="container-px flex h-16 items-center justify-between">
           
           {/* Logo actualizado con tu imagen personalizada */}
-          <a href="#top" className="flex items-center gap-2" aria-label="Pallayweb inicio">
+          <a href="/#top" className="flex items-center gap-2" aria-label="Pallayweb inicio">
             <img
               src="/imagenes/logo pallaywebv2.png"
-              alt="Pallayweb Logo"
+              alt="Pallayweb"
+              width={1674}
+              height={275}
               className="h-8 w-auto object-contain sm:h-9"
             />
           </a>
@@ -54,7 +56,7 @@ export function Navbar() {
           </ul>
 
           <div className="hidden items-center gap-2 md:flex">
-            <a href="#contacto" className="btn-ghost px-5 py-2.5">
+            <a href="/#contacto" className="btn-ghost px-5 py-2.5">
               Cotizar
             </a>
             <a
@@ -101,7 +103,7 @@ export function Navbar() {
                 ))}
                 <li className="mt-2 flex gap-2">
                   <a
-                    href="#contacto"
+                    href="/#contacto"
                     onClick={() => setOpen(false)}
                     className="btn-ghost flex-1"
                   >

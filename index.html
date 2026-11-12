@@ -5,62 +5,28 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#ffffff" />
-
-    <title>Pallayweb — Agencia de desarrollo web profesional</title>
-    <meta name="google-site-verification" content="k11LB9Qgbbx7Z0gqoXoITwG8PMPC4SODItwTenGXO6Y" />
-    <meta
-      name="description"
-      content="Pallayweb diseña y desarrolla páginas web, landing pages, tiendas online y sistemas web premium. Posicionamiento SEO, optimización de velocidad y mantenimiento. Solicita tu cotización."
-    />
-    <meta name="keywords" content="diseño web, desarrollo web, landing pages, tiendas online, ecommerce, SEO, mantenimiento web, UX/UI, Pallayweb" />
     <meta name="author" content="Pallayweb" />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://pallayweb.com/" />
+    <meta name="google-site-verification" content="k11LB9Qgbbx7Z0gqoXoITwG8PMPC4SODItwTenGXO6Y" />
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Pallayweb" />
-    <meta property="og:title" content="Pallayweb — Agencia de desarrollo web profesional" />
-    <meta
-      property="og:description"
-      content="Diseñamos páginas web, tiendas online y sistemas web premium que convierten visitantes en clientes."
-    />
-    <meta property="og:url" content="https://pallayweb.com/" />
-    <meta property="og:locale" content="es_ES" />
+    <!--
+      Título, descripción, canonical, Open Graph, Twitter y JSON-LD se generan
+      por página en el build (scripts/prerender.mjs a partir de src/seo y
+      src/content/pages.ts). No los escribas a mano aquí.
+    -->
+    <!--seo-head-->
 
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Pallayweb — Agencia de desarrollo web profesional" />
-    <meta
-      name="twitter:description"
-      content="Diseñamos páginas web, tiendas online y sistemas web premium que convierten visitantes en clientes."
-    />
-
-    <!-- Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Structured data: Organization -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Pallayweb",
-        "description": "Agencia de desarrollo web profesional: diseño de páginas web, landing pages, tiendas online, sistemas web, SEO y mantenimiento.",
-        "url": "https://Pallayweb.com/",
-        "areaServed": "ES",
-        "knowsAbout": ["Desarrollo web", "Diseño UX/UI", "SEO", "E-commerce", "Optimización de velocidad"],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "127"
+    <!-- Fuente Inter autoalojada (precarga) -->
+    <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <noscript>
+      <!-- Sin JavaScript, las animaciones de entrada no deben dejar el contenido invisible -->
+      <style>
+        [style*='opacity:0'],
+        [style*='opacity: 0'] {
+          opacity: 1 !important;
+          transform: none !important;
         }
-      }
-    </script>
+      </style>
+    </noscript>
   </head>
   <body>
     <div id="root"></div>

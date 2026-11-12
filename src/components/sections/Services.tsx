@@ -39,7 +39,7 @@ export function Services() {
                 whileHover={{ y: -4 }}
                 className="card group relative flex flex-col p-6 transition-colors hover:border-brandOrange-500 hover:shadow-soft-lg"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent-50 text-accent-600 transition-colors group-hover:bg-brandOrange-500 group-hover:text-white">
+                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent-50 text-accent-600 transition-colors group-hover:bg-brandOrange-500 group-hover:text-ink-900">
                   <Icon className="h-5 w-5" />
                 </div>
                 <h3 className="mt-5 text-base font-semibold text-ink-900">
@@ -58,14 +58,25 @@ export function Services() {
                     </li>
                   ))}
                 </ul>
-                <a
-                  href="#contacto"
-                  className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-brandOrange-500 opacity-0 transition-opacity group-hover:opacity-100"
-                  aria-label={`Solicitar ${service.title}`}
-                >
-                  Solicitar
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </a>
+                <div className="mt-5 flex items-center gap-4">
+                  {service.href && (
+                    <a
+                      href={service.href}
+                      className="inline-flex items-center gap-1 text-sm font-semibold text-accent-700 hover:underline"
+                      aria-label={`Más información sobre ${service.title}`}
+                    >
+                      Más información
+                    </a>
+                  )}
+                  <a
+                    href="#contacto"
+                    className="inline-flex items-center gap-1 text-sm font-semibold text-brandOrange-700 opacity-0 transition-opacity focus-visible:opacity-100 group-hover:opacity-100"
+                    aria-label={`Solicitar ${service.title}`}
+                  >
+                    Solicitar
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
+                </div>
               </motion.article>
             );
           })}

@@ -15,12 +15,15 @@ export type Service = {
   title: string;
   description: string;
   features: string[];
+  /** Página de detalle del servicio (si existe) */
+  href?: string;
 };
 
 export const SERVICES: Service[] = [
   {
     icon: LayoutTemplate,
     title: 'Páginas web profesionales',
+    href: '/diseno-de-paginas-web/',
     description:
       'Sitios institucionales y corporativos diseñados para comunicar tu marca y generar confianza desde el primer scroll.',
     features: ['Diseño a medida', 'Responsive', 'CMS editable'],
@@ -28,6 +31,7 @@ export const SERVICES: Service[] = [
   {
     icon: Rocket,
     title: 'Landing pages',
+    href: '/landing-pages/',
     description:
       'Páginas enfocadas en la conversión para campañas y lanzamientos, optimizadas para que cada visitante actúe.',
     features: ['Copywriting', 'A/B testing', 'Alta velocidad'],
@@ -35,6 +39,7 @@ export const SERVICES: Service[] = [
   {
     icon: ShoppingCart,
     title: 'Tiendas online',
+    href: '/tiendas-online/',
     description:
       'E-commerce completo con pasarela de pago, gestión de inventario y una experiencia de compra fluida.',
     features: ['Pasarelas de pago', 'Gestión de stock', 'Checkout optimizado'],
@@ -42,6 +47,7 @@ export const SERVICES: Service[] = [
   {
     icon: Network,
     title: 'Sistemas web',
+    href: '/desarrollo-web-a-medida/',
     description:
       'Plataformas y paneles a medida: CRM, reservas, intranets y herramientas internas para tu operación.',
     features: ['Panel admin', 'APIs', 'Roles y permisos'],
@@ -49,6 +55,7 @@ export const SERVICES: Service[] = [
   {
     icon: Search,
     title: 'Posicionamiento SEO',
+    href: '/seo-posicionamiento-web/',
     description:
       'Estrategia técnica y de contenido para aparecer en Google y atraer tráfico cualificado de forma sostenible.',
     features: ['SEO técnico', 'Keyword research', 'Reportes mensuales'],
@@ -63,6 +70,7 @@ export const SERVICES: Service[] = [
   {
     icon: Wrench,
     title: 'Mantenimiento web',
+    href: '/mantenimiento-web/',
     description:
       'Soporte continuo, actualizaciones de seguridad y mejoras para que tu sitio siempre esté al día.',
     features: ['Backups', 'Seguridad', 'Soporte prioritario'],

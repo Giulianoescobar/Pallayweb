@@ -1,0 +1,14 @@
+# Pallayweb
+
+> Agencia de desarrollo web que trabaja de forma 100% remota con clientes de América Latina, Estados Unidos y Canadá, España y el resto de Europa. Diseña y desarrolla páginas web, landing pages, tiendas online y sistemas web a medida, y ofrece SEO y mantenimiento web. Idioma de atención: español. Precios de referencia en dólares estadounidenses (USD).
+
+## Servicios
+- [Diseño de páginas web](https://www.pallayweb.com/diseno-de-paginas-web/)
+- [Desarrollo web y sistemas a medida](https://www.pallayweb.com/desarrollo-web-a-medida/)
+- [Tiendas online](https://www.pallayweb.com/tiendas-online/)
+- [Landing pages](https://www.pallayweb.com/landing-pages/)
+- [Posicionamiento SEO](https://www.pallayweb.com/seo-posicionamiento-web/)
+- [Mantenimiento web](https://www.pallayweb.com/mantenimiento-web/)
+
+## Contacto
+- [Solicitar cotización](https://www.pallayweb.com/contacto/)

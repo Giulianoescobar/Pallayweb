@@ -4,6 +4,9 @@ import { TESTIMONIALS } from '@/content/testimonials';
 import { fadeUp, staggerContainer, viewportOnce, Reveal } from '@/lib/motion';
 
 export function Testimonials() {
+  // No se muestra la sección hasta que existan testimonios reales y verificables.
+  if (TESTIMONIALS.length === 0) return null;
+
   return (
     <section className="relative overflow-hidden bg-ink-900 py-24 text-white sm:py-32">
       <div className="pointer-events-none absolute inset-0 -z-10">
